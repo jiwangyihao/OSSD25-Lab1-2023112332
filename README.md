@@ -27,6 +27,8 @@
 
 Modified for test.
 
+Modified in B2.
+
 ## Project setup
 
 ```bash
